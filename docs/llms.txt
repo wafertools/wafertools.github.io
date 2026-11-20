@@ -17,7 +17,7 @@ same code. Choose by the user's goal:
 
 ## tsmap
 - Machine-readable map: https://wafertools.github.io/tsmap/llms.txt
-- [Documentation](https://wafertools.github.io/tsmap/), [Learn tsmap](https://wafertools.github.io/tsmap/learn/) (thirteen short lessons), [glossary](https://wafertools.github.io/tsmap/learn/glossary/), [troubleshooting](https://wafertools.github.io/tsmap/troubleshooting/)
+- [Documentation](https://wafertools.github.io/tsmap/), [Learn tsmap](https://wafertools.github.io/tsmap/learn/) (fourteen short lessons), [glossary](https://wafertools.github.io/tsmap/learn/glossary/), [troubleshooting](https://wafertools.github.io/tsmap/troubleshooting/)
 - [Downloads](https://github.com/wafertools/tsmap/releases/latest) for Linux, macOS and Windows
 - [GitHub](https://github.com/wafertools/tsmap)
 

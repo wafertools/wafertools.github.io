@@ -17,6 +17,16 @@ Covers everything since both projects moved to the `wafertools` GitHub org and
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
+## Next release — Presentations from Report…, with PowerPoint
+
+**Presentations.** In tsmap, Report… in the toolbar makes a presentation of the lot or wafer in view: a title page, a contents slide, the maps, the tables and the Insights charts you choose, and the data details. Present shows it in the browser, where Print makes a PDF; Save as HTML… keeps it as one file.
+
+**PowerPoint.** Save as PowerPoint… saves the same slides as a .pptx file, with tables you can edit.
+
+**Ready-made choices.** What stands out (a slide for each item Worth a look lists, with its chart and maps), Yield, Bins, Tests, Where and Why as the Insights Overview groups them, a Test report on tests you choose, and a Full report. Several can be combined, and your own choices are kept under a name. Every Insights chart's ⋯ menu has Add to report.
+
+**For wafermap adopters.** `renderReportDeck` makes the same presentation as an HTML slide deck, and `renderReportSlides` gives its slides as data for a format of your own.
+
 ## 2026-11-06 — What divides yield at a glance, groups in What stands out, and wafers that open on what you clicked
 
 **What divides yield at a glance.** Each wafer field is one row: the worst and best group as two bars on a 0 to 100% scale, a sentence giving the gap in points, and a confidence of Clear, Possible or Not clear in place of the p-values. Fields that group the wafers the same way (a tester and the handler docked to it) are one row, and a field hidden by another (a weak probe card on wafers that also differ by recipe) is read after allowing for it.
@@ -186,7 +196,7 @@ tester details no longer clutter Group by and the plot fields.
 **Build your own plots, and keep them.** The new **Plot** tab in Insights is a chart builder. **+ New plot** opens a plot
 beside a large copy of its chart: choose scatter, histogram, box, bar or line, the field for X, Y and colour (any test, a die's position,
 a wafer's yield, or a lot field such as split, slot or temperature), and the titles, limits, log scale and direction of
-each axis. Yield by temperature or by split is a bar of pooled yield, a test per wafer is a box, a scatter can be coloured
+each axis. Yield by temperature or by split is a bar of yield, a test per wafer is a box, a scatter can be coloured
 on a gradient by a third value, and one mark per wafer combines the dies' values by mean, median or another measure. Every change is drawn at once, titles write themselves until you type your own, and each plot states how many
 wafers and dies it shows and how many it left out for a missing value. A plot is a recipe with no lot in it, so it is kept
 for the next lot, offered in the right-click menu over any selection of dies, and can be exported and imported as a file
