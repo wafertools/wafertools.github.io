@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  # Zensical, the site's builder, is pinned in requirements.txt; deploy.yml installs the same pin.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
