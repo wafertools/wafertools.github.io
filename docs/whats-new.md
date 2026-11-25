@@ -17,7 +17,7 @@ Covers everything since both projects moved to the `wafertools` GitHub org and
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
-## Next release — Presentations from Report…, with PowerPoint
+## Next release — Presentations from Report…, data colours and two sample lots
 
 **Presentations.** In tsmap, Report… in the toolbar makes a presentation of the lot or wafer in view: a title page, a contents slide, the maps, the tables and the Insights charts you choose, and the data details. Present shows it in the browser, where Print makes a PDF; Save as HTML… keeps it as one file.
 
@@ -25,7 +25,25 @@ Covers everything since both projects moved to the `wafertools` GitHub org and
 
 **Ready-made choices.** What stands out (a slide for each item Worth a look lists, with its chart and maps), Yield, Bins, Tests, Where and Why as the Insights Overview groups them, a Test report on tests you choose, and a Full report. Several can be combined, and your own choices are kept under a name. Every Insights chart's ⋯ menu has Add to report.
 
-**For wafermap adopters.** `renderReportDeck` makes the same presentation as an HTML slide deck, and `renderReportSlides` gives its slides as data for a format of your own.
+**Data colours.** A Colours button beside Maps | Insights chooses one of five sets of colours: Classic, Okabe-Ito (made for colour-blind readers), Calm, Vivid and Night. One choice sets every colour that stands for data, on every map, chart, table and report, so a colour means the same thing everywhere. Yields, counts and differences have fixed colours that run the same way in every set, and a split, a lot or a wafer keeps its own colour in every chart and on the map.
+
+**Change a bin's colour where you see it.** In tsmap, right-click a bin in a map's legend, or its chip in a chart's key, and choose Change colour…. Bin definitions opens at that bin. Clear colours, and an × beside a colour, take colours off again.
+
+**One figure for the lot's yield.** The lot's yield is the passing dies over the tested dies across every wafer. The Summary panel, the Insights Overview, the reports and Bin definitions show the same figure.
+
+**A Summary panel and Overview that read in order.** The panel opens with the lot at a glance, then Worth a look, ranked by the dies each item costs. The Overview has sections for Yield, Bins, Tests, Where and Why. Findings are written as plain sentences, and every level reads High, Medium or Low.
+
+**Fewer false patterns.** A cluster, edge ring, edge pattern or scratch is reported only when the same number of fails scattered at random would rarely make it. Wafers with no real pattern are named less often.
+
+**Filter, export and plot from the Data tables.** Each column of the Dies and Wafers tables has a filter: a range for a number, a list of values for anything else. A note says how many rows are left, and Rows: Filtered | All chooses what Copy and Export CSV hold, with `-filtered` in the name of a filtered file. Plot columns ticks columns and opens the plot builder on the chart they suggest, over the filtered rows.
+
+**Charts zoom.** Scatter, line, control, histogram and probability charts zoom with Ctrl + wheel, a trackpad pinch, Shift + drag or the keys, and a Reset zoom button puts them back. A bar or box chart with many categories shows a window of them under a scroll bar.
+
+**Dates as dates, and more ways to compare.** A field of dates is drawn as dates on a line, scatter, control or box chart. Distributions opens on the test that matters most. Statistics can be compared by wafer, by test site or by any wafer field. The correlation matrix compares tests within each wafer first, so a lot made of process splits shows how the tests move together, not the splits.
+
+**In tsmap.** Changing the colour theme keeps you on the same page, tab and view. Load sample data offers two lots: a Process corner lot with its split file, and a Production lot of 25 wafers on four test sites, one STDF file per wafer. A dialog asks "Discard your changes?" before it throws away work. A recent file that has been moved or deleted is greyed out and reads Not found. Bin colours have a swatch and a colour picker, and the toolbar menus work from the keyboard. Learn tsmap follows the new screens, with a lesson on Report….
+
+**For wafermap adopters.** `dataColors` and `registerDataColorScheme` choose and add colour sets, and `onEditBinColor` lets a reader change one bin's colour from where they see it; the old `binColorScheme` and `valueColorScheme` are read for one release. `renderReportDeck` makes the same presentation as an HTML slide deck, `renderReportSlides` gives its slides as data for a format of your own, and `presentationPresets` and `combinePresets` supply the ready-made choices. `LotStatsSummary.stats.yield` gives the lot's yield figure. `wireMenuA11y` gives a menu of your own the keyboard behaviour of wafermap's menus.
 
 ## 2026-11-06 — What divides yield at a glance, groups in What stands out, and wafers that open on what you clicked
 

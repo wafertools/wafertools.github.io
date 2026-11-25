@@ -50,7 +50,7 @@ Save this as an HTML file and open it in a browser. There is no build step.
 ```
 
 The map colours each die by bin, with the passing bin in green and the failing bin in red.
-The toolbar switches plot mode and colour scheme, rotates or flips the wafer, zooms, and
+The toolbar switches plot mode and data colours, rotates or flips the wafer, zooms, and
 downloads a PNG.
 
 In your own project, install it from npm:
