@@ -17,7 +17,7 @@ Covers everything since both projects moved to the `wafertools` GitHub org and
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
-## Next release — Presentations, data colours and two sample lots
+## 2026-11-30 — Presentations, data colours and two sample lots
 
 **Presentations.** In tsmap, Presentation… in the toolbar makes a presentation of the lot or wafer in view: a title page, a contents slide, the maps, the tables and the Insights charts you choose, and the data details. Present shows it in the browser, where Print makes a PDF; Save as HTML… keeps it as one file.
 
@@ -52,6 +52,8 @@ Covers everything since both projects moved to the `wafertools` GitHub org and
 **In tsmap.** The top row is the same on a map and on a lot, with Colours, View, Summary, Maps | Insights, Filter… and Reports in fixed places. View holds the overlays, legend, orientation and gallery columns; Greyscale joins Reverse gradient in Colours. Button words shorten as the window narrows. Changing the colour theme keeps you on the same page, tab and view. Load sample data offers two lots: a Process corner lot with its split file, and a Production lot of 25 wafers on four test sites, one STDF file per wafer. A dialog asks "Discard your changes?" before it throws away work. A recent file that has been moved or deleted is greyed out and reads Not found. Bin colours have a swatch and a colour picker, and the toolbar menus work from the keyboard. Learn tsmap follows the new screens, with slides on data colours, table filters, Plot columns and chart zoom, and a lesson on presentations.
 
 **For wafermap adopters.** `dataColors` and `registerDataColorScheme` choose and add colour sets, and `onEditBinColor` lets a reader change one bin's colour from where they see it; your own bin palettes and value gradients (`registerBinColorScheme`, `registerValueColorScheme`, chosen with `binColorScheme` and `valueColorScheme`) are listed in the Colours menu under their names and stay when the reader picks another set (see the upgrading guide). `renderReportDeck` makes the same presentation as an HTML slide deck, `renderReportSlides` gives its slides as data for a format of your own, and `presentationPresets` and `combinePresets` supply the ready-made choices. `LotStatsSummary.stats.yield` gives the lot's yield figure. `wireMenuA11y` gives a menu of your own the keyboard behaviour of wafermap's menus.
+
+*See: [tsmap v0.3.0](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#030--2026-11-30), [wafermap v0.41.0](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md#0410--2026-11-30)*
 
 ## 2026-11-06 — What divides yield at a glance, groups in What stands out, and wafers that open on what you clicked
 
