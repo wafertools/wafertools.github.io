@@ -17,6 +17,16 @@ Covers everything since both projects moved to the `wafertools` GitHub org and
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
+## 2026-12-03 — Clearer tooltips, and headers that match your page
+
+In tsmap 0.3.1 and wafermap 0.41.2.
+
+**Tooltips that say more.** Buttons on the toolbar, the maps, the charts and in dialogs have tooltips that say what they do. Tooltips show with the keyboard as well as the mouse, and close with Escape.
+
+**The same tooltip for your own controls.** If you build on the library, `wireTooltip` and `setHint` give your buttons and menus the tooltip the map's controls have.
+
+**Headers that match the page.** The gallery's header and the Insights tabs take the colour of the page behind them, so they blend in on dark and custom themes.
+
 ## 2026-11-30 — Presentations, data colours and two sample lots
 
 **Presentations.** In tsmap, Presentation… in the toolbar makes a presentation of the lot or wafer in view: a title page, a contents slide, the maps, the tables and the Insights charts you choose, and the data details. Present shows it in the browser, where Print makes a PDF; Save as HTML… keeps it as one file.
