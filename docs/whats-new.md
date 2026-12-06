@@ -27,6 +27,20 @@ In tsmap 0.3.1 and wafermap 0.41.2.
 
 **Headers that match the page.** The gallery's header and the Insights tabs take the colour of the page behind them, so they blend in on dark and custom themes.
 
+**Bin rows filter the map.** In the Summary panel, a click on a bin's row filters the map or gallery to that bin, as its legend entry does. **Ctrl / Cmd + click** adds or removes further bins, and a second click clears the filter.
+
+**Faded dies follow your theme.** Dies outside a filter are faded towards the theme's text colour, on light, dark and custom themes.
+
+**Log axes and sweeps.** A bar chart or goal plot with a log axis is drawn. A sweep takes its legend, units and axis names from the series it draws, and says why when nothing is drawn.
+
+**Chart editor.** In a low window the chart is drawn shorter so that its axis title shows, and a chart that cannot be drawn shows the reason.
+
+**Pages with their own styles.** If you build on the library, its interface keeps its layout on a page that styles `button`, `input`, `table`, `svg` and other elements for itself.
+
+**Columns for charts over a table.** `renderChartsTab` has a Columns control and the keys 1 to 5; `renderCharts` takes `columns`.
+
+*See: [tsmap v0.3.1](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#031--2026-12-03), [wafermap v0.41.2](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md#0412--2026-12-03)*
+
 ## 2026-11-30 — Presentations, data colours and two sample lots
 
 **Presentations.** In tsmap, Presentation… in the toolbar makes a presentation of the lot or wafer in view: a title page, a contents slide, the maps, the tables and the Insights charts you choose, and the data details. Present shows it in the browser, where Print makes a PDF; Save as HTML… keeps it as one file.
