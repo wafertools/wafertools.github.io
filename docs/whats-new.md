@@ -1,22 +1,37 @@
 ---
-description: "What is new in tsmap and wafermap, release by release: new and improved features for people who use the app or build on the library."
+description: "What is new in tsmap, wafermap and stdf-tools, release by release: new and improved features for people who use the app or build on the library."
 ---
 
 # What's New
 
 A plain-language, timelined summary of new and meaningfully improved capabilities across
-**wafermap** and **tsmap** — for people using the app, or building on the library, not for
+**wafermap**, **tsmap** and **stdf-tools** — for people using the app, or building on the library, not for
 contributors. Only genuinely user/adopter-facing capabilities are listed here: internal
 refactors, dependency bumps, docs-only fixes, and process/tooling changes are skipped, even
 when they're a real fix worth having. For the complete technical record of everything that
 shipped, see each project's own changelog:
 [wafermap](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md) ·
-[tsmap](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md).
+[tsmap](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md), and the
+[stdf-tools releases](https://github.com/wafertools/stdf-tools/releases).
 
-Covers everything since both projects moved to the `wafertools` GitHub org and
+Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org and
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
+## 2026-12-16 — stdf-tools: check and repair STDF and ATDF files
+
+A new tool, stdf-tools 0.2.0.
+
+**Find out what is wrong.** It says whether a file is valid, lists every problem with the section of the specification behind it, and shows the lot, wafers, bins and tests.
+
+**Repair it.** Incomplete or invalid files are repaired where the specification says how. A value with no right answer is written as a marked placeholder or left alone, and you are told which.
+
+**Work with the data.** Convert between STDF and ATDF, search and edit records, export parts and results as CSV, and split or merge lots by wafer.
+
+**Where it runs.** [In your browser](https://wafertools.github.io/stdf-tools/), where files stay on your computer, as a desktop app for Linux, macOS and Windows, and on the command line.
+
+*See: [stdf-tools v0.2.0](https://github.com/wafertools/stdf-tools/releases/tag/v0.2.0)*
+
 ## 2026-12-03 — Clearer tooltips, and headers that match your page
 
 In tsmap 0.3.1 and wafermap 0.41.2.

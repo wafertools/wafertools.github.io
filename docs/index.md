@@ -1,6 +1,6 @@
 ---
 title: "Wafer map tools for semiconductor test data"
-description: "Free, open-source tools for semiconductor wafer test data: tsmap, a desktop and browser wafer map viewer, and wafermap, a JavaScript wafer map library."
+description: "Free, open-source tools for semiconductor wafer test data: tsmap, a desktop and browser wafer map viewer, wafermap, a JavaScript wafer map library, and stdf-tools, which checks and repairs STDF and ATDF files."
 ---
 
 # wafertools
@@ -11,8 +11,8 @@ and spatial statistics, and browsing STDF/ATDF/CSV/JSON/Parquet test results.
 ![Three wafer maps coloured by leakage, between bin-share and box-plot charts grouped by process corner](images/wafertools-cover-light.png#only-light)
 ![Three wafer maps coloured by leakage, between bin-share and box-plot charts grouped by process corner](images/wafertools-cover-dark.png#only-dark)
 
-There are two projects, and which one you want depends on a single question: **do you
-want to look at wafer data, or put wafer maps inside something you are building?**
+There are three projects. Which one you want depends on the job: **look at wafer data, put
+wafer maps inside something you are building, or check and repair a test data file.**
 
 ## I want to look at wafer data → **tsmap**
 
@@ -48,6 +48,18 @@ exports.
 [npm](https://www.npmjs.com/package/@wafertools/wafermap) ·
 [GitHub](https://github.com/wafertools/wafermap)
 
+## I have a test data file to check or repair → **stdf-tools**
+
+**[stdf-tools](https://wafertools.github.io/stdf-tools/)** inspects STDF and ATDF files, repairs incomplete or invalid ones with a
+report of every problem, converts between the two formats, exports CSV tables, and splits or
+merges lots. It runs [in your browser](https://wafertools.github.io/stdf-tools/), where files stay on your computer, as a desktop
+app for Linux, macOS and Windows, and on the command line.
+
+[Open it in the browser](https://wafertools.github.io/stdf-tools/) ·
+[Download](https://github.com/wafertools/stdf-tools/releases/latest) ·
+[User guide](https://wafertools.github.io/stdf-tools/help.html) ·
+[GitHub](https://github.com/wafertools/stdf-tools)
+
 ## Common questions
 
 [How to draw a wafer map from an STDF file](draw-wafer-map-from-stdf.md) ·
@@ -56,23 +68,23 @@ exports.
 ## What changed recently
 
 [**What's New**](whats-new.md) is a curated, plain-language timeline of new capabilities
-across both projects.
+across the projects.
 
 ## Why these exist
 
-Both are written by **Paul Robins**, who has spent over 30 years building test data
+All three are written by **Paul Robins**, who has spent over 30 years building test data
 analysis software: wafer map and chart viewers, and the platforms they were built on.
 
 A lot of that work leaned on free software, and it was a good deal. These projects are
 some of it going back the other way, prompted by finding out that engineers doing this
 job today still have no decent free option for wafer test map analysis.
 
-Both are MIT licensed: free to use, modify and redistribute, including in commercial and
+All are MIT licensed: free to use, modify and redistribute, including in commercial and
 closed-source products.
 
 ## Support
 
-Both projects are free, open-source and MIT-licensed, and will stay that way. If they save
+The projects are free, open-source and MIT-licensed, and will stay that way. If they save
 you time, you can support them on [Ko-fi](https://ko-fi.com/wafertools). If your company
 relies on them, please consider sponsoring them monthly: [how to support wafertools](support.md).
 Bug reports and sample files help just as much.
@@ -83,4 +95,4 @@ Bug reports and sample files help just as much.
 ## Questions
 
 [GitHub Discussions](https://github.com/wafertools/.github/discussions)
-is open to anyone using either project.
+is open to anyone using these projects.

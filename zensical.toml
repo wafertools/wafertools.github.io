@@ -1,6 +1,6 @@
 [project]
 site_name   = "wafertools"
-site_description = "Free, open-source tools for semiconductor wafer test data: the tsmap wafer map viewer and the wafermap JavaScript library."
+site_description = "Free, open-source tools for semiconductor wafer test data: the tsmap wafer map viewer, the wafermap JavaScript library and stdf-tools for STDF and ATDF files."
 site_url    = "https://wafertools.github.io/"
 site_author = "Paul Robins"
 repo_url    = "https://github.com/wafertools"
@@ -12,10 +12,11 @@ nav = [
     { "Draw a wafer map from STDF" = "draw-wafer-map-from-stdf.md"  },
     { "Wafer maps in JavaScript"   = "wafer-maps-in-javascript.md"  },
   ] },
-  # External: this site is a hub, so the two project sites are top-level tabs
+  # External: this site is a hub, so the project sites are top-level tabs
   # rather than something you have to read the About page to find.
   { "wafermap"   = "https://wafertools.github.io/wafermap/" },
   { "tsmap"      = "https://wafertools.github.io/tsmap/"    },
+  { "stdf-tools" = "https://wafertools.github.io/stdf-tools/" },
   { "Support"    = "support.md"   },
 ]
 
