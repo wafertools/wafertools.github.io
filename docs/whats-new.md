@@ -18,6 +18,22 @@ Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org 
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
+## 2026-12-16 — stdf-tools: records in ATDF terms
+
+In stdf-tools 0.2.1.
+
+**Read and edit ATDF as ATDF.** On the Records tab, **Show as: ATDF | STDF** chooses how records are shown. The ATDF view uses the ATDF field names, with letters such as `P` and `F` in place of flag bytes, and you can search and edit in it. An ATDF file opens in this view.
+
+**Command line packages.** Downloads for Linux (Intel/AMD and ARM), Windows and macOS, with [install scripts](https://github.com/wafertools/stdf-tools#installing-the-command-line-program).
+
+**Damaged and unusual files.** A damaged file that has custom records between its records keeps every part. Test results that belong to no part are reported.
+
+**Merging.** Files in different byte orders can be merged.
+
+**Units and symbols.** Text such as `µA` and `°C` keeps its characters in CSV tables and summaries.
+
+*See: [stdf-tools v0.2.1](https://github.com/wafertools/stdf-tools/releases/tag/v0.2.1)*
+
 ## 2026-12-16 — stdf-tools: check and repair STDF and ATDF files
 
 A new tool, stdf-tools 0.2.0.
