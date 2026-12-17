@@ -18,6 +18,36 @@ Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org 
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
+## 2026-12-17 — stdf-tools: set lot and wafer values
+
+In stdf-tools 0.4.0.
+
+**Set values from the command line.** `stdf-tools set mir.lot_id=ABC132 in.stdf -o out.stdf` changes lot and wafer values in STDF and ATDF files, and nothing else.
+
+**Add a missing wafer.** Set a wafer value on a file with no wafer records, such as `wir.wafer_id=ABC132-06`, and the wafer records are added around its parts.
+
+**Pipe one command into another.** Give `-` to read from stdin or write to stdout, for example `stdf-tools repair in.stdf -o - | stdf-tools set mir.lot_id=ABC132 - -o out.stdf`.
+
+**A shorter problem list.** A problem found in many records is one row with a count, which opens to list them. The text report lists the first three and counts the rest.
+
+*See: [stdf-tools v0.4.0](https://github.com/wafertools/stdf-tools/releases/tag/v0.4.0) · [examples](https://github.com/wafertools/stdf-tools#setting-lot-and-wafer-values)*
+
+---
+
+## 2026-12-17 — tsmap: problems in STDF and ATDF files are reported
+
+In tsmap 0.3.2.
+
+**See what is wrong with a file.** The load log now says when an STDF or ATDF file holds incomplete parts, part counts that do not match the dies read, or repeated wafers or die positions.
+
+**Damaged files keep loading.** Bytes that are not records are passed over, the records after them are read, and the log says how many bytes were passed over. Test results are taken only from their own die.
+
+**Part ID in the die list.** When the file has part IDs, the die list, the Dies table and their CSV exports show them, so dies with no position can be told apart.
+
+*See: [tsmap v0.3.2](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#032--2026-12-17)*
+
+---
+
 ## 2026-12-16 — stdf-tools: records in ATDF terms
 
 In stdf-tools 0.2.1.
