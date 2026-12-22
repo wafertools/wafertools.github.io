@@ -18,6 +18,18 @@ Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org 
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
+## 2026-12-18 — stdf-tools: which results to use, and inputs that are never replaced
+
+In stdf-tools 0.4.1.
+
+**See which results to use.** The results table has a `result_usable` column. It is `true` when a result's flags allow its value to be used, and `false` when the test had an alarm, timed out, was aborted or not run, or its value is flagged as unreliable, out of scale, drifting or oscillating. Filter on it to leave out the results the specification says not to use. The value itself is written as the file stores it. The web page and the desktop app have the column too.
+
+**Your files are never replaced.** On the command line, `repair`, `set`, `split` and `merge` refuse to write a file that is one of their inputs, including when `-o` is the folder that holds the inputs. Nothing is written; give a different folder.
+
+*See: [stdf-tools v0.4.1](https://github.com/wafertools/stdf-tools/releases/tag/v0.4.1) · [exporting tables](https://github.com/wafertools/stdf-tools#exporting-tables)*
+
+---
+
 ## 2026-12-17 — stdf-tools: set lot and wafer values
 
 In stdf-tools 0.4.0.
@@ -224,7 +236,7 @@ a cluster of a single failing bin where other bins' fails sit beside it. ([The I
 
 **The Insights charts are plots you can edit.** Yield, bin pareto, pass rate, box plot, histogram, trend and scatter are drawn by the same machinery as your
 own plots, so **Edit as plot** in a chart's ⋯ menu opens any of them as a plot of your own to change and keep. Every chart has an **About this chart** line,
-and the charts name the section of the user guide that explains them, which opens beside the app when you click it. ([Plots](https://wafertools.github.io/wafermap/user-guide/#plots))
+and the charts name the section of the user guide that explains them, which opens beside the app when you click it. ([Plots](https://wafertools.github.io/wafermap/user-guide/#charts))
 
 **One filter for the maps, the gallery and Insights.** **Filter…**, the last button in the toolbar row, keeps only the wafers and dies that meet conditions
 you set: one split, bin 1, a ring, a range of a test, wafers below a yield. A wafer condition removes the wafer's card; a die condition draws the dies it
@@ -248,7 +260,7 @@ the Findings panel says they are not included, with the number of tests and dies
 button. For a lot, one click analyses every wafer. Findings about tests failing their limits are always included. In tsmap the
 **Show test-value findings** menu item is gone: the offer is in the panel you are already reading. In wafermap the analysis now runs by
 default within that budget (`enableTestValueAnalysis: 'auto'`), and `onStatsSummaryChange` reports a re-run.
-([Findings panel](https://wafertools.github.io/wafermap/user-guide/#5-findings-panel), [tsmap guide](https://wafertools.github.io/tsmap/user-guide/#test-value-findings))
+([Findings panel](https://wafertools.github.io/wafermap/user-guide/#5-findings), [tsmap guide](https://wafertools.github.io/tsmap/user-guide/#test-value-findings))
 
 **Findings that say what they measured.** A test finding names its statistic: "CONT_V mean" or "CONT_V limit fail rate", with every rate
 in percentage points, so a rate difference is never read as a shift in the test's values. The report's links stay in the report, with a
@@ -294,7 +306,7 @@ points on a wafer of a few hundred dies.
 Every wafer then draws the field grid and is checked for failures that repeat at the same place in every field. In wafermap, a die's
 **Reticle cell** (its place inside the mask) and **Reticle shot** (where on the wafer the mask was placed for it) join ring and quadrant
 as categories to colour, compare and split yield by, and the Overview gains a **Reticle cell yield** grid: a cell that is low across
-every wafer points at the mask, not the wafer. ([Plots](https://wafertools.github.io/wafermap/user-guide/#plots), [tsmap Reticle](https://wafertools.github.io/tsmap/user-guide/#reticle))
+every wafer points at the mask, not the wafer. ([Plots](https://wafertools.github.io/wafermap/user-guide/#charts), [tsmap Reticle](https://wafertools.github.io/tsmap/user-guide/#reticle))
 
 **Pass/fail tests are plot fields.** A functional test, or a derived test that gives a verdict, is a Pass or Fail category under
 **Verdicts**, so "Vth for the dies that pass the scan chain and those that fail it" is a box with two boxes. A derived test can also read a
@@ -316,7 +328,7 @@ for the next lot, offered in the right-click menu over any selection of dies, an
 to share. **Delete all plots…** clears the list after asking you to confirm (it says how many, and points to **Export plots…** for a copy),
 and **Undo** brings it back for ten seconds. **Add examples** draws one plot of each type from the lot to start from, and a title you typed is checked against its plot, so one that still names a test you have since swapped out is flagged. In tsmap your plots are remembered between sessions. A plot that needs a test the open lot lacks is kept,
 dimmed, with the reason, and it checks a test's name as well as its number, so a plot saved against another test program
-is never drawn against the wrong measurement. ([Plots guide](https://wafertools.github.io/wafermap/user-guide/#plots), [screenshot](https://wafertools.github.io/wafermap/images/guide-plot-tab.png), [plot editor](https://wafertools.github.io/wafermap/images/guide-plot-editor.png), [Insights example](https://wafertools.github.io/wafermap/examples/insights.html), [in tsmap](https://wafertools.github.io/tsmap/user-guide/#your-own-plots), [tsmap screenshot](https://wafertools.github.io/tsmap/images/plots-tab.png))
+is never drawn against the wrong measurement. ([Plots guide](https://wafertools.github.io/wafermap/user-guide/#charts), [screenshot](https://wafertools.github.io/wafermap/images/guide-plot-tab.png), [plot editor](https://wafertools.github.io/wafermap/images/guide-plot-editor.png), [Insights example](https://wafertools.github.io/wafermap/examples/insights.html), [in tsmap](https://wafertools.github.io/tsmap/user-guide/#your-own-charts), [tsmap screenshot](https://wafertools.github.io/tsmap/images/plots-tab.png))
 
 **A Data tab in Insights.** The last Insights tab shows the wafers in scope as tables, one at a time: **Statistics** (the
 test-values and functional-tests tables), **Dies** (one row per die with a column per test, sortable, and smooth to scroll
@@ -331,7 +343,7 @@ widths from it. ([Sweep cards](https://wafertools.github.io/wafermap/user-guide/
 
 **A plotted test's limits are drawn, and yield can be split by ring, quadrant, bin or die position.** A plot of a test that has limits
 carries them as dashed lines, short for test limits and long for spec limits, each labelled with its value, and a plot's editor dims
-a choice that would leave a plot that cannot be drawn, with the reason. ([Plots](https://wafertools.github.io/wafermap/user-guide/#plots))
+a choice that would leave a plot that cannot be drawn, with the reason. ([Plots](https://wafertools.github.io/wafermap/user-guide/#charts))
 
 **A chart saved as an image says what it is, and a printed chart says the same.** Its title, the settings of its controls, its
 population and count, and its colour key travel with it, and the controls that only act on the screen are left off the printed page.
@@ -353,7 +365,7 @@ Insights on or off. ([Charting dies and wafers](https://wafertools.github.io/waf
   a ring or quadrant of the yield diagrams, a level of a sweep curve, a drag across the wafer-to-wafer trend, and a plot's point, bar or
   box each open the menu on exactly the dies they count, and a Wafers-table row opens its wafer. ([What a click does](https://wafertools.github.io/wafermap/user-guide/#what-a-click-does))
 - **Plots and sweeps from a selection.** The right-click Value histogram offers **Edit as new plot**, a saved sweep opens in its editor
-  over just the selected dies, and a new plot or sweep is kept only if you add it. ([Plots](https://wafertools.github.io/wafermap/user-guide/#plots), [Sweep cards](https://wafertools.github.io/wafermap/user-guide/#sweep-cards))
+  over just the selected dies, and a new plot or sweep is kept only if you add it. ([Plots](https://wafertools.github.io/wafermap/user-guide/#charts), [Sweep cards](https://wafertools.github.io/wafermap/user-guide/#sweep-cards))
 
 **Compare the same place across a lot.** In a gallery, **Select on every wafer** applies a box or click made on any card at
 the same die positions on every card, so an edge ring, a scratch zone or a reticle corner is read lot-wide, and the
@@ -526,7 +538,7 @@ limits (Lo limit / Hi limit), each labelled and dashed differently so the two ar
 When a test has both, a **Limits** choice switches all four charts together between both (the
 default), either kind, or none. Gridlines are lighter so the limits stand out, and the scatter
 marks a limit that falls outside its plotted range at the edge, as the other charts already did.
-The wafer map itself still judges pass/fail by the test limits. ([Spec limits](https://wafertools.github.io/wafermap/guide/data/#spec-limits-on-test-parameters))
+The wafer map itself still judges pass/fail by the test limits. ([Spec limits](https://wafertools.github.io/wafermap/guide/data/#test-limits-on-test-parameters))
 
 **Spec limits can come from your own files.** A test-definitions file sets spec limits with
 `lsl`/`usl` (or `lo_spec`/`hi_spec`) columns, beside test limits in `lo_limit`/`hi_limit`, and a
@@ -560,7 +572,7 @@ limits it was judged against on the tester (Lo limit / Hi limit) and the process
 specification limits (LSL/USL) — the two are frequently different, and conflating them has
 always been a source of confusion. Process capability (Cpk and friends) now measures against a
 test's spec limits when it has them, and against its test limits otherwise, and says which one it
-used. Every chart, table and report labels the two apart. ([Spec limits](https://wafertools.github.io/wafermap/guide/data/#spec-limits-on-test-parameters))
+used. Every chart, table and report labels the two apart. ([Spec limits](https://wafertools.github.io/wafermap/guide/data/#test-limits-on-test-parameters))
 
 **A result exactly on a limit is judged the way the file says, not assumed.** STDF and ATDF each
 record whether a value equal to a test's limit counts as a pass or a fail; that rule is now read
@@ -978,7 +990,7 @@ panel got no hint that a whole category of finding had been skipped, and nothing
 them into the menu to discover it. tsmap now estimates the cost: under about a second it simply
 runs the analysis and notes it in the log; over that, the Findings panel itself carries a row
 saying what is missing, how much data it would cover and roughly how long it would take, with an
-**Analyse** button. The offer and its price arrive together, where you are already looking. ([Value findings](https://wafertools.github.io/tsmap/user-guide/#value-findings))
+**Analyse** button. The offer and its price arrive together, where you are already looking. ([Value findings](https://wafertools.github.io/tsmap/user-guide/#test-value-findings))
 
 **Point tsmap at a folder instead of picking files.** **Open files** and **Add files** each gained
 a ▾ offering *Choose files…* or *Scan a folder…*, and dropping a folder onto the window now scans

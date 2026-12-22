@@ -24,7 +24,7 @@ to say which column is which.
    opens as a gallery of maps.
 
 No STDF file to hand? Try
-[a sample lot with an edge-ring defect](https://wafertools.github.io/tsmap/app/?dataUrl=https%3A%2F%2Fwafertools.github.io%2Ftsmap%2Fsamples%2Ftsmap-edge-ring-lot.stdf&dataFormat=stdf).
+[a sample lot with an edge-ring defect](https://wafertools.github.io/tsmap/app/?dataUrl=https%3A%2F%2Fwafertools.github.io%2Ftsmap%2Fsamples%2Ftsmap-edge-ring-lot.zip&dataFormat=zip).
 The sample files are synthetic and contain no real device data.
 
 ## What you get
