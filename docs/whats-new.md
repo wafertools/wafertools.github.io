@@ -18,6 +18,28 @@ Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org 
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
+## Next release — Sort, group and shrink the maps, a view that stays when you change a setting, and findings that allow for chance
+
+**Arrange the maps.** **Arrange**, in the row above the maps, sorts them by yield or name and groups them by an attribute such as split or tester, with each group's yield. **Small maps** shows a whole lot of 25 wafers at a size you can compare at a glance; click a wafer's name to open it. The maps and Insights share one Group by.
+
+**Findings that allow for chance.** Findings, outlier wafers and strong correlations are judged against what random variation would give for that number of dies or wafers. A lot with nothing wrong shows fewer of them, and a wafer's yield is coloured as low only when the drop is more than chance. The strength of a lot's finding comes from both its size and its certainty, so some may read High, Medium or Low where they read differently before. A wafer 10 points or more below the lot's median yield is always Medium or High, so one bad wafer in a large lot is easy to see.
+
+**Analyse from Insights.** Where regions, patterns and test sites have not been analysed, an **Analyse** button does it. With one group picked under **Show**, it analyses that group's wafers alone.
+
+**Room for the map on a small screen.** On a phone or in a narrow window, the Summary panel sits below the maps at full width instead of beside them.
+
+**Capability for a test with one limit.** A test with only a low or only a high limit has a Cpk and a Ppk to that limit, in the capability chart, the test tables and the report.
+
+**Die # in the die list.** Every die has a number: its place in its wafer's data. The die list and the Dies table show it when a die has no position, and their CSV files always have it.
+
+**In tsmap.** Changing a setting (wafer diameter, reticle, retest rule, value filter, bin definitions, splits or a setup file) keeps the plot mode, the open Insights tab, Group by, the order of the maps and the filter. Large lots open sooner: 25 wafers with 266,000 dies and 51 tests are ready about 40% sooner in a test on Linux, and you can use the window while a large lot is analysed. **Presentation…** is in the **Reports** menu, beside the Summary report, the data tables and the gallery image. A recent file on a slow network drive no longer holds up the window.
+
+**For wafermap adopters.** `arrangement` sets how a gallery opens, and `reportActions` adds your own entries to the **Reports** menu. `setItems` takes new wafers with their new analysis and keeps the view the reader chose. In a worker, `runWithAnalysis` reports its progress and `analyzeInputs` returns the analysis alone, for a page that builds its own maps. A page that draws maps loads about a fifth less code at first. New examples show [a whole lot on one screen](https://wafertools.github.io/wafermap/examples/whole-lot.html), [wafers added as they arrive](https://wafertools.github.io/wafermap/examples/live-update.html), [reports from your own code](https://wafertools.github.io/wafermap/examples/reports.html) and [opening an STDF file](https://wafertools.github.io/wafermap/examples/open-stdf.html).
+
+*See: [tsmap changelog](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md), [wafermap changelog](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md)*
+
+---
+
 ## 2026-12-18 — stdf-tools: which results to use, and inputs that are never replaced
 
 In stdf-tools 0.4.1.
@@ -48,7 +70,7 @@ In stdf-tools 0.4.0.
 
 ## 2026-12-17 — tsmap: problems in STDF and ATDF files are reported
 
-In tsmap 0.3.2.
+In tsmap 0.3.2 and wafermap 0.41.3.
 
 **See what is wrong with a file.** The load log now says when an STDF or ATDF file holds incomplete parts, part counts that do not match the dies read, or repeated wafers or die positions.
 
@@ -56,7 +78,7 @@ In tsmap 0.3.2.
 
 **Part ID in the die list.** When the file has part IDs, the die list, the Dies table and their CSV exports show them, so dies with no position can be told apart.
 
-*See: [tsmap v0.3.2](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#032--2026-12-17)*
+*See: [tsmap v0.3.2](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#032--2026-12-17), [wafermap v0.41.3](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md#0413--2026-12-17)*
 
 ---
 
@@ -151,6 +173,14 @@ In tsmap 0.3.1 and wafermap 0.41.2.
 **For wafermap adopters.** `dataColors` and `registerDataColorScheme` choose and add colour sets, and `onEditBinColor` lets a reader change one bin's colour from where they see it; your own bin palettes and value gradients (`registerBinColorScheme`, `registerValueColorScheme`, chosen with `binColorScheme` and `valueColorScheme`) are listed in the Colours menu under their names and stay when the reader picks another set (see the upgrading guide). `renderReportDeck` makes the same presentation as an HTML slide deck, `renderReportSlides` gives its slides as data for a format of your own, and `presentationPresets` and `combinePresets` supply the ready-made choices. `LotStatsSummary.stats.yield` gives the lot's yield figure. `wireMenuA11y` gives a menu of your own the keyboard behaviour of wafermap's menus.
 
 *See: [tsmap v0.3.0](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#030--2026-11-30), [wafermap v0.41.0](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md#0410--2026-11-30)*
+
+## 2026-11-07 — tsmap: a lot in several files opens as one
+
+In tsmap 0.2.4.
+
+**Several files of one lot are one load.** When every file names the same lot and no wafer ID repeats, such as one file for each test session or a zip of them, the wafers keep their own IDs and tsmap does not ask you to label them.
+
+*See: [tsmap v0.2.4](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#024--2026-11-07)*
 
 ## 2026-11-06 — What divides yield at a glance, groups in What stands out, and wafers that open on what you clicked
 
