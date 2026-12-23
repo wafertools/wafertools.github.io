@@ -20,7 +20,7 @@ Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org 
 ---
 ## Next release — Sort, group and shrink the maps, a view that stays when you change a setting, and findings that allow for chance
 
-**Arrange the maps.** **Arrange**, in the row above the maps, sorts them by yield or name and groups them by an attribute such as split or tester, with each group's yield. **Small maps** shows a whole lot of 25 wafers at a size you can compare at a glance; click a wafer's name to open it. The maps and Insights share one Group by.
+**Arrange the maps.** **Arrange**, in the row above the maps, sorts them by yield or name and groups them by an attribute such as split or tester, with each group's yield. **Small maps** shows a whole lot of 25 wafers at a size you can compare at a glance; click a wafer's name to open it, and press **S** to switch between small maps and full cards. The maps and Insights share one Group by.
 
 **Findings that allow for chance.** Findings, outlier wafers and strong correlations are judged against what random variation would give for that number of dies or wafers. A lot with nothing wrong shows fewer of them, and a wafer's yield is coloured as low only when the drop is more than chance. The strength of a lot's finding comes from both its size and its certainty, so some may read High, Medium or Low where they read differently before. A wafer 10 points or more below the lot's median yield is always Medium or High, so one bad wafer in a large lot is easy to see.
 
