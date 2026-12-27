@@ -18,7 +18,10 @@ Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org 
 `@wafertools` npm scope (2026-08-01) — see each changelog directly for anything earlier.
 
 ---
-## Next release — Sort, group and shrink the maps, a view that stays when you change a setting, and findings that allow for chance
+
+## 2026-12-27 — Sort, group and shrink the maps, a view that stays when you change a setting, and findings that allow for chance
+
+In tsmap 0.4.0 and wafermap 0.42.0.
 
 **Arrange the maps.** **Arrange**, in the row above the maps, sorts them by yield or name and groups them by an attribute such as split or tester, with each group's yield. **Small maps** shows a whole lot of 25 wafers at a size you can compare at a glance; click a wafer's name to open it, and press **S** to switch between small maps and full cards. The maps and Insights share one Group by.
 
@@ -36,7 +39,7 @@ Covers everything since wafermap and tsmap moved to the `wafertools` GitHub org 
 
 **For wafermap adopters.** `arrangement` sets how a gallery opens, and `reportActions` adds your own entries to the **Reports** menu. `setItems` takes new wafers with their new analysis and keeps the view the reader chose. In a worker, `runWithAnalysis` reports its progress and `analyzeInputs` returns the analysis alone, for a page that builds its own maps. A page that draws maps loads about a fifth less code at first. New examples show [a whole lot on one screen](https://wafertools.github.io/wafermap/examples/whole-lot.html), [wafers added as they arrive](https://wafertools.github.io/wafermap/examples/live-update.html), [reports from your own code](https://wafertools.github.io/wafermap/examples/reports.html) and [opening an STDF file](https://wafertools.github.io/wafermap/examples/open-stdf.html).
 
-*See: [tsmap changelog](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md), [wafermap changelog](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md)*
+*See: [tsmap v0.4.0](https://github.com/wafertools/tsmap/blob/main/CHANGELOG.md#040--2026-12-27), [wafermap v0.42.0](https://github.com/wafertools/wafermap/blob/main/CHANGELOG.md#0420--2026-12-27)*
 
 ---
 
